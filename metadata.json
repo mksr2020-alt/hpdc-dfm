@@ -1,0 +1,6 @@
+{
+  "name": "HPDC DFM Interactive",
+  "description": "High Pressure Die Casting Design for Manufacturing tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
